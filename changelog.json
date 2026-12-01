@@ -731,6 +731,13 @@
     "The size and console-picture fixes from 1.88.78 and 1.88.79 are included."
    ],
    "dimensions": true
+  },
+  "1.88.81": {
+   "title": null,
+   "changes": [
+    "Shift+Alt (pick the whole object, ignoring groups) now shows the gumball on what you picked whenever Gumball is on. The pick works exactly as before and still selects only the picked objects. Enter does not repeat it. Switch: \"Show the gumball after a Shift+Alt pick\" on the Dev tab; OFF restores the earlier behaviour."
+   ],
+   "dimensions": false
   }
  }
 }
