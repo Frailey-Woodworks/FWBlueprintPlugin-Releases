@@ -754,6 +754,14 @@
     "Switch: \"Full-size, unlocked console picture\" on the Dev tab; OFF restores the earlier smaller, locked picture."
    ],
    "dimensions": false
+  },
+  "1.88.84": {
+   "title": null,
+   "changes": [
+    "ConsoleSheetExport now includes parts you copied from a build-package page and placed on a cut sheet. Before, anything still carrying build-package markers was left out of the cut-sheet image even when it sat on that sheet's Cut List layer inside the frame (Donna Haynes sheet 8: the exploded frame assembly was missing). Build-package drawings that are not on the Cut List layer still stay out of cut sheets. Nothing is moved and no markers are removed.",
+    "Switch: \"Export build-page copies placed on a cut sheet\" on the Dev tab; OFF restores the earlier behaviour."
+   ],
+   "dimensions": false
   }
  }
 }
