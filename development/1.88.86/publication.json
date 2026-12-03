@@ -1,0 +1,7 @@
+{
+  "version": "1.88.86",
+  "title": "Blueprint 1.88.86 (dev) - Build export keeps parts copied from another run",
+  "commit": "338d14bce4194eac5bad4062441ecd535c1d3f2b",
+  "prerelease": true,
+  "make_latest": "false"
+}
