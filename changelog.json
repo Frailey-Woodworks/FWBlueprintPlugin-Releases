@@ -738,6 +738,13 @@
     "Shift+Alt (pick the whole object, ignoring groups) now shows the gumball on what you picked whenever Gumball is on. The pick works exactly as before and still selects only the picked objects. Enter does not repeat it. Switch: \"Show the gumball after a Shift+Alt pick\" on the Dev tab; OFF restores the earlier behaviour."
    ],
    "dimensions": false
+  },
+  "1.88.82": {
+   "title": null,
+   "changes": [
+    "When a file already has a title page that isn't the standard layout (wrong paper size, or a heading missing or repeated), Title Page now builds a fresh standard page with the console picture instead of stopping with \"This title block differs from the audited template\". The existing page is left unchanged, and the command line says which headings didn't match. Switch: \"Build a new title page when the existing one isn't the standard layout\" on the Dev tab; OFF restores the earlier stop."
+   ],
+   "dimensions": false
   }
  }
 }

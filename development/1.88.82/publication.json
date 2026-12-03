@@ -1,0 +1,7 @@
+{
+  "version": "1.88.82",
+  "title": "Blueprint 1.88.82 (dev) - Title Page builds a new page when the existing one isn't standard",
+  "commit": "9cc0209909ae36a3bcb73b00982123020d31d4ce",
+  "prerelease": true,
+  "make_latest": "false"
+}
