@@ -813,6 +813,18 @@
     "FWBlockLayerRestore puts the original layers back; FWBlockLayerAudit lists blocks that won't follow their layer."
    ],
    "dimensions": false
+  },
+  "1.88.91": {
+   "title": null,
+   "changes": [
+    "New RemoveEdgeProfile command (Tools tab: Remove edge profiles): takes chamfers, roundovers and fingernails back to sharp edges.",
+    "Reads the part as it is now, so it works after lengthening, scaling or cutting, on straight, curved and freeform edges.",
+    "Pick parts, edges or profile faces; filter by type and size; orange preview with a count; one Undo puts it back.",
+    "Profiles it can't rebuild safely are skipped with the reason; inside corners on curved faces are skipped for now.",
+    "Every changed part ends with MergeAllCoplanarFaces and ShrinkTrimmedSrf.",
+    "One edge about 4 ms; whole models run in the background with progress, and Esc cancels with nothing changed."
+   ],
+   "dimensions": false
   }
  }
 }

@@ -1,0 +1,7 @@
+{
+  "version": "1.88.91",
+  "title": "Blueprint 1.88.91 (dev) - Remove edge profiles (RemoveEdgeProfile)",
+  "commit": "b4f0be3757626d1764c84900ac050c40e140b504",
+  "prerelease": true,
+  "make_latest": "false"
+}
