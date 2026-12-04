@@ -801,6 +801,18 @@
     "Each rule has its own switch on the Dev tab; OFF restores 1.88.88."
    ],
    "dimensions": false
+  },
+  "1.88.90": {
+   "title": null,
+   "changes": [
+    "New FWBlockLayer command (Tools tab: Blocks to layer): selected blocks move to a layer and take that layer's colour, hide when it's off and lock when it's locked, like any other object.",
+    "Colours and materials set directly on parts inside a block (brass screws, black hinges) are kept.",
+    "Every copy of a changed block follows its own layer; the command line says how many copies that affects. One Undo reverts it.",
+    "Linked blocks are skipped with a message; ConvertLinked=Yes embeds them first.",
+    "Block contents go on a new FW Block Contents layer; keep it on.",
+    "FWBlockLayerRestore puts the original layers back; FWBlockLayerAudit lists blocks that won't follow their layer."
+   ],
+   "dimensions": false
   }
  }
 }

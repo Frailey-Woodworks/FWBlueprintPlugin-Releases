@@ -1,0 +1,7 @@
+{
+  "version": "1.88.90",
+  "title": "Blueprint 1.88.90 (dev) - Blocks follow their layer (FWBlockLayer)",
+  "commit": "37794a08ec40b59e7a8e5382773aaaadbfb6cc38",
+  "prerelease": true,
+  "make_latest": "false"
+}
