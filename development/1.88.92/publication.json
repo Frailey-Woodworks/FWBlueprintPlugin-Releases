@@ -1,0 +1,7 @@
+{
+  "version": "1.88.92",
+  "title": "Blueprint 1.88.92 (dev) - RemoveEdgeProfile reads shaped coves correctly",
+  "commit": "92f1eb4e0f04af34f26c18f1e6d0a94c0e573bf7",
+  "prerelease": true,
+  "make_latest": "false"
+}
