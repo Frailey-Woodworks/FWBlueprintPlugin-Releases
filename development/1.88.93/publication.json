@@ -1,0 +1,7 @@
+{
+  "version": "1.88.93",
+  "title": "Blueprint 1.88.93 (dev) - Moving a block to another layer brings its contents along",
+  "commit": "add26b57ec7f1bccdbdc53d6688cbe0352955aa0",
+  "prerelease": true,
+  "make_latest": "false"
+}
