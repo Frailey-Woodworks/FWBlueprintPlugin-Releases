@@ -872,6 +872,14 @@
     "Tear sheet exports are now double the resolution: Standard is 400 ppi (a 14\" page exports 5600 px wide), Print 600. The PDF uses the same resolution. The \"Sheet - PDF + PNG\" selection export preset goes from 2800 to 5600 px."
    ],
    "dimensions": true
+  },
+  "1.88.97": {
+   "title": "Tear sheets export on the paper colour",
+   "changes": [
+    "TearSheet and TearSheetExport now paint the house paper colour (#E9E5DE) behind the whole page, in both the PNG and the PDF. Before, pages were transparent, so every viewer showed them on white.",
+    "Everything else stays as 1.88.96 made it: double resolution (5600 px on a 14\" page), short dimensions in the detail size, and the axon heading clearing the width dimension."
+   ],
+   "dimensions": true
   }
  }
 }
