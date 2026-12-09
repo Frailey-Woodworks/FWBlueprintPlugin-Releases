@@ -1,0 +1,7 @@
+{
+  "version": "1.88.99",
+  "title": "Blueprint 1.88.99 (dev) - Axon heading clears the width dimension properly",
+  "commit": "6983c86d24a2dc2add7a81dd831af3aa4ffbb120",
+  "prerelease": true,
+  "make_latest": "false"
+}
