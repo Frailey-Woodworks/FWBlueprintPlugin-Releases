@@ -1,0 +1,4 @@
+Title: Tear sheets keep chamfer creases; exports no longer change the Rhino background
+- Chamfers and other hard creases are drawn again where they run close beside another part, for example the chamfer along the top of an apron just under the case wall. Only smooth roundover seams are trimmed where they hug an outline.
+- Export Tear Sheet Selection and the tear-sheet export no longer touch Rhino's viewport Background colour. A coloured (Paper or White) PDF page is now painted by a temporary fill behind the drawing that is removed right after the capture. Previously the export borrowed the Background setting and could leave it set to the paper colour.
+- Every tear-sheet line now records what drew it (outline, seam, crease, hole and so on, the part it belongs to, and the edge type) for the line review page. Drawings are unchanged by this.

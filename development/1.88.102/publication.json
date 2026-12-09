@@ -1,0 +1,7 @@
+{
+  "version": "1.88.102",
+  "title": "Blueprint 1.88.102 (dev) - Tear sheets keep chamfer creases; exports no longer change the Rhino background",
+  "commit": "868934cc66b4744ffe881a15bf6da12540976043",
+  "prerelease": true,
+  "make_latest": "false"
+}
