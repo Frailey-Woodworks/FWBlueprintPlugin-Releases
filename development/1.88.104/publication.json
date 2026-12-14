@@ -1,0 +1,7 @@
+{
+  "version": "1.88.104",
+  "title": "Blueprint 1.88.104 (dev) - RemoveEdgeProfile gives back each curved surface as one face",
+  "commit": "7a5b57542988f4a169f3f4dc250f2c2b1c1400dd",
+  "prerelease": true,
+  "make_latest": "false"
+}
