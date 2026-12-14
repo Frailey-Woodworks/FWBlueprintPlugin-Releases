@@ -1,0 +1,7 @@
+{
+  "version": "1.88.103",
+  "title": "Blueprint 1.88.103 (dev) - RemoveEdgeProfile removes roundovers that follow a curved edge and stop partway",
+  "commit": "408dc3d8421f25a2c21ad7145c420e2f051288e4",
+  "prerelease": true,
+  "make_latest": "false"
+}
