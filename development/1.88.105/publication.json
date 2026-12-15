@@ -1,0 +1,7 @@
+{
+  "version": "1.88.105",
+  "title": "Blueprint 1.88.105 (dev) - Tear sheets draw real holes, keep chamfers, and regenerate one piece without touching others",
+  "commit": "28548899b153db73a20f4bbc1c669b256394a20a",
+  "prerelease": true,
+  "make_latest": "false"
+}
