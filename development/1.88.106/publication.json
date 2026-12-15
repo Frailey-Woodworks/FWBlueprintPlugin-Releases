@@ -1,0 +1,7 @@
+{
+  "version": "1.88.106",
+  "title": "Blueprint 1.88.106 (dev) - Leg CNC profiles are drawn with the fewest lines and true arcs",
+  "commit": "eca868c630b0dbf7ca711c6d9a11e1004e676db8",
+  "prerelease": true,
+  "make_latest": "false"
+}
