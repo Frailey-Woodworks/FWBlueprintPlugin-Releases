@@ -1,0 +1,7 @@
+{
+  "version": "1.88.109",
+  "title": "Blueprint 1.88.109 (dev) - RemoveEdgeProfile removes chamfers that run around rounded corners",
+  "commit": "1d171e06f47db210450add2d2bbb17a5ff9091ee",
+  "prerelease": true,
+  "make_latest": "false"
+}

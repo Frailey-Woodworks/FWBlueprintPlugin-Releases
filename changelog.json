@@ -978,6 +978,13 @@
     "A sheet page with objects set to Ghost (FW Ghosted) or another see-through mode is now exported in Arctic like every other page. The ghosted objects still come out see-through. Before, the whole page switched to Shaded and came out grey."
    ],
    "dimensions": false
+  },
+  "1.88.109": {
+   "title": "RemoveEdgeProfile removes chamfers that run around rounded corners",
+   "changes": [
+    "Chamfers that follow a curved face, such as a small chamfer running along an edge, around a rounded plan corner and across the end, are now removed together and rebuilt sharp, with one face per surface. Before, they were skipped or left the part with extra faces."
+   ],
+   "dimensions": false
   }
  }
 }
