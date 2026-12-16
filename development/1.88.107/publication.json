@@ -1,0 +1,7 @@
+{
+  "version": "1.88.107",
+  "title": "Blueprint 1.88.107 (dev) - RemoveEdgeProfile leaves joinery alone and lets you choose; Stock to Order drops sheet goods",
+  "commit": "a593963e4e47c571211bcc5b29b862b9b3453376",
+  "prerelease": true,
+  "make_latest": "false"
+}
