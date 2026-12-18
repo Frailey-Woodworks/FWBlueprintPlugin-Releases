@@ -985,6 +985,15 @@
     "Chamfers that follow a curved face, such as a small chamfer running along an edge, around a rounded plan corner and across the end, are now removed together and rebuilt sharp, with one face per surface. Before, they were skipped or left the part with extra faces."
    ],
    "dimensions": false
+  },
+  "1.88.110": {
+   "title": "Tear sheets handle door-mounted trays and wine racks",
+   "changes": [
+    "Parts mounted on a swing door (door trays, their shelves and rails) now travel with the door: they are hidden in the front interior view and never measured as bays.",
+    "A rack built from many small slats is drawn as one insert with a single \"Wine rack\" label, instead of being measured slot by slot.",
+    "Sheet titles move clear of dimensions on small pieces."
+   ],
+   "dimensions": true
   }
  }
 }
