@@ -1015,6 +1015,14 @@
     "Labels with no clear spot get a fallback instead of silently overlapping."
    ],
    "dimensions": false
+  },
+  "1.88.113": {
+   "title": "Tear sheets - readable labels and sturdier geometry",
+   "changes": [
+    "Labels with no clear spot (for example \"Wine rack\" on a rack) now cut the linework behind them in exported PDFs and PNGs, so they read cleanly.",
+    "Projection and dimensions share one front direction, tolerances follow the model's units, there is one printed-text measurement, and line rules are thread-safe."
+   ],
+   "dimensions": true
   }
  }
 }
