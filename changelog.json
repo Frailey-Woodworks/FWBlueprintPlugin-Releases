@@ -1023,6 +1023,13 @@
     "Projection and dimensions share one front direction, tolerances follow the model's units, there is one printed-text measurement, and line rules are thread-safe."
    ],
    "dimensions": true
+  },
+  "1.88.114": {
+   "title": "Tear sheets - overall heights round up to 1/8\"",
+   "changes": [
+    "An overall height that lands on an odd 1/16\" now rounds UP to the next 1/8\" on the front and axon views (for example 27 9/16\" shows as 27 5/8\"). Other dimensions are unchanged."
+   ],
+   "dimensions": true
   }
  }
 }
