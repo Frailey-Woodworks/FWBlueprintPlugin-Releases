@@ -1030,6 +1030,14 @@
     "An overall height that lands on an odd 1/16\" now rounds UP to the next 1/8\" on the front and axon views (for example 27 9/16\" shows as 27 5/8\"). Other dimensions are unchanged."
    ],
    "dimensions": true
+  },
+  "1.88.115": {
+   "title": "Tear sheets - no more stacked lines",
+   "changes": [
+    "Where two tear-sheet lines would print on top of each other, the heavier line wins and the lighter line (or just its overlapping stretch) is removed. Equal weights keep one copy. Dimensions, text and notes are never touched.",
+    "Makes the sheets much easier to edit: about 20-40% fewer curves, one line per edge."
+   ],
+   "dimensions": true
   }
  }
 }
