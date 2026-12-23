@@ -1045,6 +1045,15 @@
     "A long Shipping Address no longer stops the title page. Line breaks and extra spaces are tidied, the text can shrink to 0.05 in, and common words are abbreviated (Street to St, Suite to Ste...) only when needed. The full address is always kept; if it still overruns, the page is made and a warning says by how much."
    ],
    "dimensions": false
+  },
+  "1.88.118": {
+   "title": "Tear Sheet v2 as its own command (TearSheetV2) + owner page rules",
+   "changes": [
+    "New command TearSheetV2: same page, dimensions, titles and export as TearSheet, with Front and Axon linework from the new Tear Sheet v2 drawing engine (clean line ends, consistent weights, owner rules built in). TearSheet itself keeps the original drawing.",
+    "Both commands: a shelf is labelled Fixed only when it really is fixed (tags win); every drawer gets a centred Drawer label; no shelf label under a turntable insert; repeated in-bay height dimensions are dropped; case tops and lift-lid front plates are never labelled as shelves or drawers; label masks are invisible.",
+    "TearSheetV2 option Gaps (default Off) adds movable-part gaps to the drawing copy."
+   ],
+   "dimensions": true
   }
  }
 }
