@@ -1,0 +1,10 @@
+{
+  "Format": 1,
+  "Product": "FWBlueprintPlugin",
+  "PluginId": "bcb8bf5e-b4ee-45f9-a3ea-bc54de4a7248",
+  "Version": "1.88.120",
+  "Commit": "8f429ba71cb1b7aa7d125db9f592a4a22fdeac92",
+  "Package": "https://github.com/Frailey-Woodworks/FWBlueprintPlugin-Releases/releases/download/v1.88.120/FWBlueprintPlugin-1.88.120-win-x64.zip",
+  "Sha256": "cbfc5919b3fa9954126649bef88d1d6d962f258535333fc8528c3879783db352",
+  "Bytes": 12610182
+}
