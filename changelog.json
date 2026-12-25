@@ -1117,6 +1117,22 @@
     "If the sharp corner can't be worked out from the model, the measured length prints with \"verify length\"."
    ],
    "dimensions": false
+  },
+  "1.88.165": {
+   "title": "BuildBlueprint: the whole blueprint in one command",
+   "changes": [
+    "New command BuildBlueprint: tear sheet, Console Auto, build package and title page in one run, then exports the pages. The separate commands stay. One Undo takes it all back.",
+    "CNC notes are one group. Change a line and the lines below move to keep the spacing.",
+    "CNC setups come from the job's own programs again: file name, bit and board size. The folder move on December 4 had cut that link.",
+    "New CNC setups when the job has a program: exterior walls, interior walls, light bar, center doors and handles.",
+    "Fixed: a shelf with a cutout in an end bay was drawn turned 90 degrees on the CNC page.",
+    "A program that does not fit the drawn part prints \"check file and bit with Asher\" or \"check blank direction with Asher\" instead of a guess.",
+    "Steel record dividers get a sheet with their hole locations.",
+    "The lift lid backer strip stays off every page until the lid goes on.",
+    "Simple edges are noted on the assembly picture. Three or more identical boards are drawn once with a quantity.",
+    "Files saved by 1.88.125 behave as before until Console Auto runs on the whole piece."
+   ],
+   "dimensions": false
   }
  }
 }
