@@ -1,0 +1,7 @@
+{
+  "version": "1.88.125",
+  "title": "Blueprint 1.88.125 (dev) - Mitered boards print their full cut length",
+  "commit": "4dbcbe6be902037abb24d071cc064f4ab7f40f6a",
+  "prerelease": true,
+  "make_latest": "false"
+}
