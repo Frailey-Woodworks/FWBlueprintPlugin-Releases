@@ -1151,6 +1151,17 @@
     "The shapes of your original parts are never written to, including loose leg surfaces. Console Auto still saves its tags on them."
    ],
    "dimensions": true
+  },
+  "1.88.190": {
+   "title": null,
+   "changes": [
+    "The title page run on its own now waits for your CNC programs, so stock lines can't go missing without notice. If the programs can't be read, the page says \"check cnc file with Asher\".",
+    "When a job has no CNC folder of its own and another project's folder is used, the page names that folder.",
+    "Wine rack: each CNC note sits below its own drawing, in the same wording as all other setups.",
+    "The run log says success only after the tags are saved.",
+    "Louvered and mesh doors: \"cuts past the drawing\" prints only when a cut really leaves the drawing."
+   ],
+   "dimensions": false
   }
  }
 }
