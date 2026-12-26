@@ -1,0 +1,4 @@
+- Shelves with grooves and a cord notch: when the CNC program proves which way the blank lies, the page shows it turned the right way with file name and bit. If one cut differs, the page adds a line to check with Asher.
+- When a client has more than one project folder and neither the file name nor its folder names the project, the piece's layer name picks the program folder. If that match isn't certain, the page says which folder was used and to check with Asher.
+- Metal parts such as brass rods, posts and door fittings are no longer counted as wood. The run lists what it left off the cut list.
+- When a program matches the cuts but not its own stock size, the page says "program stock size differs, check with Asher".
