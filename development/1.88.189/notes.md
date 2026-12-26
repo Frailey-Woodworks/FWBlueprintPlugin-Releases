@@ -1,0 +1,13 @@
+Title: CNC pages follow your real programs, with safer checks
+- CNC setups no longer drop off the pages when the program lookup is slow.
+- The bit on the page now comes from the CNC program itself, such as "1/2" Ball Nose", not from the file name.
+- A program that fits by size and cuts is used even when its file name says another part. The page then adds a "check with Asher" line.
+- When a job has no program for a part, the page says so instead of inventing a file name.
+- The turntable insert page shows its CNC cuts in order, underside then top, with file, bit and how to flip the board.
+- A tear out blocker line is printed where the program cuts past an edge. A switch turns it off.
+- Two solid doors that match print as one drawing with a quantity. Left and right are named only when the boards are truly different hands.
+- Parts with damaged surfaces are still drawn and carry a "check with Asher" line. No part is left off without a message.
+- A second copy of the lid, drawn open, no longer changes the overall height or adds a board.
+- Sliding doors left open in the model are drawn closed in the build package. The tear sheet shows them as modeled.
+- Missing leg lines on the tear sheet front are back, and shelf labels stay clear of dimension lines.
+- The shapes of your original parts are never written to, including loose leg surfaces. Console Auto still saves its tags on them.
