@@ -1,0 +1,3 @@
+- Front views with a "Removeable shelf" label now also label the fixed shelf above it, when the open space over that shelf is visible and high enough.
+- Red notes give no location when an unassigned part reaches more than 3 inches past the recognized piece.
+- Red notes no longer print a size for open surfaces whose thickness can't be proven.
