@@ -1,0 +1,7 @@
+{
+  "version": "1.88.192",
+  "title": "Blueprint 1.88.192 (dev) - Tear sheet crash fix, safer clean-up, incomplete doors",
+  "commit": "dd186235602d284255ac99acc2bae0a6d10c0010",
+  "prerelease": true,
+  "make_latest": "false"
+}

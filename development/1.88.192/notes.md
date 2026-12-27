@@ -1,0 +1,7 @@
+- Rhino closing itself while drawing a tear sheet: the drawing steps that could collide no longer run at the same time.
+- Build Package no longer deletes dimensions from earlier build pages. Cleanup steps throughout the plugin now remove only what the plugin made.
+- An incomplete door no longer stops the whole cut list. The other pages still print, and the door gets a red line to check with Asher.
+- Loose shelves inside a cabinet no longer make the plugin refuse the piece. Separate furniture is still refused.
+- Doors marked as mesh doors that also have wooden slats: the slats get their own drawing and quantity. Other doors with slats over mesh stay "louvered + mesh", as before.
+- A freestanding solid block that looks like a speaker is left off the cut list with a red line. If it touches other parts, it stays marked for review.
+- Backs of side compartments are labeled as back panels.
