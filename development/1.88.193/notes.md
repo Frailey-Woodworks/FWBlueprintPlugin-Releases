@@ -1,0 +1,3 @@
+- Cut lists of heavy pieces are faster: Edward Yennock's whole blueprint takes about 1 minute instead of 4, Bruce Steel's about 3.5 instead of 5. The drawings and quantities stay the same.
+- Running the cabinet command again now replaces its old dimensions and captions too. Ones you recolored, moved or retyped stay. Leftovers from older versions stay as well.
+- Red notes about a part without a category now give the part's overall size when it can be measured.
