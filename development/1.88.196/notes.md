@@ -1,0 +1,4 @@
+- Pieces with damaged, very detailed legs no longer freeze the command. The surfaces are rebuilt where possible, and the sheet says to check that part.
+- Louvered doors, including sliding ones, and doors with bars over cane or mesh now print complete frame parts. Cane and mesh are never drawn.
+- If one drawing takes too long, the rest of the cut list still prints, with a red note for what is missing.
+- Lift lid hinge kits stay off the cut list, and identical loose parts share one drawing with a quantity.
