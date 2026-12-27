@@ -1,0 +1,3 @@
+- If drawing time runs out on a very detailed model, the tear sheet now keeps the views that were finished, with a red note naming the missing one.
+- If no view was finished, Build Blueprint puts a red note about it on the cut list, and your previous tear sheet stays as it was.
+- Sheets that finish in time look the same as before.
