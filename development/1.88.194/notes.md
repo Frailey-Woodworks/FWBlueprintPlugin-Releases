@@ -1,0 +1,5 @@
+- Red notes about a part without a category now also say where it sits in the piece, for example "center, top, back". When the plugin can't be sure, it gives only the size.
+- More of those parts get their size, including open and damaged ones.
+- Wine rack pages: the CNC block stays below its own wall unless placing it beside prints the page clearly larger. The file name no longer ends in ".nc".
+- Cut lists no longer contain invisible point-sized lines.
+- The title page keeps going when a door can't be read, and says so.
