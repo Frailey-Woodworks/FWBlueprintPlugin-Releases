@@ -1256,6 +1256,14 @@
     "After a tear sheet, print display turns itself off when you leave the top-down view."
    ],
    "dimensions": false
+  },
+  "1.88.201": {
+   "title": "Sheet export works with a build page on the cut list",
+   "changes": [
+    "ConsoleSheetExport no longer reports \"every frame is empty\" when a build package page sits on the Cut List layer. That page now exports with the cut list, in its place in the row.",
+    "The build package export leaves such a page out, so it is not exported twice."
+   ],
+   "dimensions": false
   }
  }
 }
